@@ -1,6 +1,6 @@
 @{
     RootModule        = 'Kritical.PS.OmniFramework.psm1'
-    ModuleVersion     = '1.2.0'
+    ModuleVersion     = '1.3.0'
     GUID              = 'b3d1f5c9-7a4e-4c8b-9e2f-1a7c3b8d2e4f'
     Author            = 'Joshua Finley'
     CompanyName       = 'Kritical Pty Ltd'
@@ -19,6 +19,8 @@
     # PSWriteOffice ships PSWriteWord/Excel/PowerPoint via separate modules in some versions; treat as optional.
 
     FunctionsToExport = @(
+        # The one parallel engine (UNIFY, 27 Dec 2026)
+        'Invoke-KriticalParallel',
         # 1.2.0 -- completion layer (PSFramework TEPP): tab-complete parameters and named presets
         'Register-KriticalCompleter', 'Register-KriticalPreset', 'Get-KriticalPreset', 'Resolve-KriticalPreset', 'Get-KriticalCompleter',
         # Banner
